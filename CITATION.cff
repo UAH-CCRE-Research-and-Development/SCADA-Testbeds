@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+title: SCADA_Testbeds
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Mohammad
+    family-names: Alim
+    email: mohammad.alim@uah.edu
+    name-particle: E.
+    affiliation: University of Alabama in Huntsville
+    orcid: 'https://orcid.org/0009-0005-3370-907X'
+identifiers:
+  - type: url
+    value: >-
+      https://ieeexplore.ieee.org/iel7/10115054/10114957/10115122.pdf
+    description: >-
+      The URL of the publication where the software was
+      introduced.
+  - type: doi
+    value: 10.1109/SoutheastCon51012.2023.10115122
+    description: The DOI of the research publication.
+  - type: url
+    value: >-
+      https://github.com/UAH-CCRE-Research-and-Development/SCADA-Testbeds
+    description: The URL of the public GitHub repository.
+repository-code: >-
+  https://github.com/UAH-CCRE-Research-and-Development/SCADA-Testbeds
+abstract: >-
+  This paper documents the release of several testbeds,
+  which model control systems from various critical
+  infrastructure industries. Included with the models is a
+  set of data logs related to normal operations and
+  cyberattacks exploited against these systems. The normal
+  operations for each system were a constrained random set
+  of scenarios that operate the system in normal manual and
+  automated modes as well as attack scenarios. The
+  cyberattacks include reconnaissance, denial-of-service,
+  man-in-the-middle, and injection; some attacks fall under
+  more than one of these categories. Use cases of these
+  testbeds include obtaining datasets to train defensive
+  applications that utilize machine learning.
+keywords:
+  - SCADA
+  - testbeds
+  - cybersecurity
+  - datasets
+  - OpenPLC
+license: CC-BY-NC-4.0
